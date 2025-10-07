@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Crab Taller Creativo - Diseño gráfico, personalización de artículos, sublimación, recorte de vinil, grabado y corte láser.">
+    <title>Crab Taller Creativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Variables de Colores para el Estilo Minimalista Pop */
+        :root {
+            --bg-color: #FFFFFF;
+            --text-color: #222222;
+            --accent-color: #29ABE2; /* Azul Vibrante que se alinea con el logo */
+            --light-gray: #F5F5F5;
+        }
+
+        /* Estilos Generales y Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ----------------------- Header y Logo ----------------------- */
+        header {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--light-gray);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo-header {
+            width: 50px;
+            height: auto;
+            margin-right: 10px;
+        }
+        header h1 {
+            font-size: 2rem;
+            color: var(--accent-color);
+            letter-spacing: 1px;
+        }
+        
+        /* ----------------------- Navegación ----------------------- */
+        nav {
+            display: flex;
+            justify-content: center;
+            background: var(--light-gray);
+            border-bottom: 2px solid var(--light-gray);
+        }
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            display: block;
+            transition: color 0.3s ease, background 0.3s ease;
+            font-weight: 700;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+            background: rgba(41, 171, 226, 0.1);
+        }
+
+        /* ----------------------- Sección Hero ----------------------- */
+        .hero {
+            background: url('http://googleusercontent.com/file_content/3') no-repeat center/cover; /* Imagen de portada */
+            color: var(--text-color);
+            text-align: center;
+            padding: 8rem 2rem;
+            position: relative;
+            background-blend-mode: soft-light;
+            background-color: rgba(255, 255, 255, 0.8);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: auto;
+        }
+        .hero .cta-button {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 12px 30px;
+            margin-top: 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .hero .cta-button:hover {
+            background-color: #1d80a3;
+            transform: translateY(-3px);
+        }
+
+        /* ----------------------- Sección de Servicios ----------------------- */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1100px;
+            margin: auto;
+        }
+        #servicios h2 {
+            font-size: 2.2rem;
+            color: var(--accent-color);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        .service {
+            background: var(--bg-color);
+            padding: 1.5rem;
+            text-align: center;
+            border-radius: 10px;
+            border-left: 5px solid var(--accent-color);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        .service h3 {
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        /* ----------------------- Pie de Página ----------------------- */
+        footer {
+            background: var(--light-gray);
+            color: var(--text-color);
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+            border-top: 2px solid var(--light-gray);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .footer-logo {
+            width: 30px;
+            height: auto;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ----------------------- Media Queries (Responsive) ----------------------- */
+        @media (max-width: 768px) {
+            .hero { padding: 6rem 1.5rem; }
+            .hero h2 { font-size: 2rem; }
+            header h1 { font-size: 1.8rem; }
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.5rem; }
+            nav a { padding: 0.8rem 1rem; }
+            .hero h2 { font-size: 1.8rem; }
+            section { padding: 2rem 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="http://googleusercontent.com/file_content/1" alt="Logo Crab" class="logo-header">
+        <h1>Crab Taller Creativo</h1>
+    </header>
+    <nav>
+        <a href="#inicio">INICIO</a>
+        <a href="#servicios">SERVICIOS</a>
+        <a href="#contacto">CONTACTO</a>
+    </nav>
+    <section class="hero" id="inicio">
+        <h2>Diseño Creativo con Pasión</h2>
+        <p>
+            Transformamos tus ideas en diseños impactantes y productos personalizados con la calidad que mereces.
+        </p>
+        <a href="#servicios" class="cta-button">Ver Servicios</a>
+    </section>
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Diseño Gráfico</h3>
+                <p>Creación de identidad visual y material gráfico atractivo para tu marca o proyecto.</p>
+            </div>
+            <div class="service">
+                <h3>Personalización</h3>
+                <p>Artículos personalizados con tu estilo: tazas, camisetas, libretas y más.</p>
+            </div>
+            <div class="service">
+                <h3>Sublimación</h3>
+                <p>Impresión de alta calidad en textiles y objetos con colores vibrantes y duraderos.</p>
+            </div>
+            <div class="service">
+                <h3>Recorte de Vinil</h3>
+                <p>Decoración y rotulación precisa para publicidad y señalética.</p>
+            </div>
+            <div class="service">
+                <h3>Grabado y Corte Láser</h3>
+                <p>Detalles finos en madera, acrílico y más, con acabados profesionales.</p>
+            </div>
+        </div>
+    </section>
+    <footer id="contacto">
+        <img src="http://googleusercontent.com/file_content/1" alt="Logo Crab Footer" class="footer-logo">
+        <p>📍 San Cristóbal de las Casas, Chiapas, México</p>
+        <p>📞 <a href="tel:+529677777777">+52 967 777 7777</a> | ✉️ <a href="mailto:contacto@crabtaller.com">contacto@crabtaller.com</a></p>
+        <p>&copy; 2025 Crab Taller Creativo - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
